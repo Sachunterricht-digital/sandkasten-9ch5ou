@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Forma-Test Würfelgebäude</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+  body { margin: 0; background: #fff; color: #111; font-family: -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p { margin: 0 0 16px; color: #444; }
+  model-viewer { width: 100%; height: 60vh; min-height: 360px; border: 1px solid #ccc; border-radius: 8px; background: #fff; }
+  h2 { font-size: 17px; margin: 32px 0 8px; }
+  img { width: 100%; height: auto; border: 1px solid #ccc; border-radius: 8px; }
+  a { color: #0b4f8a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Würfelgebäude aus 7 Würfeln</h1>
+  <p>Mit dem Finger oder der Maus drehen, mit zwei Fingern zoomen.</p>
+  <model-viewer src="wuerfelgebaeude.glb" camera-controls auto-rotate shadow-intensity="0.6" exposure="1.1" camera-orbit="45deg 60deg auto" alt="Würfelgebäude aus 7 Würfeln"></model-viewer>
+
+  <h2>Ansichten (Rohausgabe)</h2>
+  <img src="ansichten.svg" alt="Ansichten von vorn, rechts, oben und schräg">
+
+  <h2>3D-Bild (Rohausgabe)</h2>
+  <img src="3d.png" alt="Würfelgebäude schräg von oben">
+
+  <p style="margin-top:24px"><a href="wuerfelgebaeude.stl" download>STL für den 3D-Druck</a></p>
+</main>
+</body>
+</html>
